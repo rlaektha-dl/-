@@ -1,0 +1,6 @@
+{
+  "name": "Midnight Mart 24 - 심야 편의점 진상 손님",
+  "description": "네온 사인이 빛나는 시티팝 야간 편의점에서 손님의 신분증과 구매 물품의 모순을 찾아 승인·거절하는 단일 HTML 웹 게임.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
